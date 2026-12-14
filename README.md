@@ -16,9 +16,9 @@ Click the **`Fork`** button at the top-right of this page, then click
 **`Create fork`**. Leave every option as its default.
 
 - **What this does:** creates a complete copy of this lab under *your* GitHub
-  account. After this, `github.com/ivycollegiate-development/password-strength-lab`
+  account. After this, `github.com/ivycollegiate-development/apcyber-u1-password-strength-lab`
   is the *upstream* (the teacher's copy) and
-  `github.com/<your-username>/password-strength-lab` is *your* copy.
+  `github.com/<your-username>/apcyber-u1-password-strength-lab` is *your* copy.
 - **Why this is necessary:** you don't have permission to edit the teacher's
   repository. The fork gives you a copy you fully own, and — crucially — your
   completed work, commits, and results live in *your* copy, where the grading
@@ -29,8 +29,8 @@ Click the **`Fork`** button at the top-right of this page, then click
 Copy *your fork's* URL from your browser's address bar. On your machine, run:
 
 ```
-git clone https://github.com/<your-username>/password-strength-lab.git
-cd password-strength-lab
+git clone https://github.com/<your-username>/apcyber-u1-password-strength-lab.git
+cd apcyber-u1-password-strength-lab
 ```
 
 Replace `<your-username>` with your actual GitHub username.
@@ -44,7 +44,7 @@ Replace `<your-username>` with your actual GitHub username.
 
 **Check yourself:** run `pwd` and `ls`. You should see the lab files
 (`crack.py`, `README.md`, `hashed_passwords.txt`) listed. If you don't, you are
-in the wrong folder — go back and `cd` into `password-strength-lab`.
+in the wrong folder — go back and `cd` into `apcyber-u1-password-strength-lab`.
 
 ### Step 3: Run the cracker
 
@@ -138,7 +138,7 @@ git push origin main
   delivery.
 
 **Verify it worked — do not skip this:**
-1. Go to `https://github.com/<your-username>/password-strength-lab` in your
+1. Go to `https://github.com/<your-username>/apcyber-u1-password-strength-lab` in your
    browser and refresh the page. You should see YOUR table, not the blank one.
    If you still see the blank template, the push didn't land — re-run the three
    commands above from the lab folder.
